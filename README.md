@@ -1,6 +1,14 @@
 # Hi, I'm Arya Wira Pratama 👋
 
 <p align="center">
+  <img src="assets/aksara-banner.png" width="100%" alt="AKSARA26 - Javanese Developer Identity"/>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=D6BC86&center=true&vCenter=true&width=600&lines=Informatics+Engineering+Student;Learning+C%2B%2B+%26+Python;Exploring+Linux+%26+Computer+Systems;Learning+in+Public;Wiwit%C3%A9+isa+jalaran+saka+kulina." alt="Typing SVG"/>
+</p>
+
+<p align="center">
   <img src="Profile.jpg" width="180" alt="Arya Wira Pratama"/>
 </p>
 
@@ -24,10 +32,11 @@ Saat ini aku masih menjelajahi dunia komputer dan belum mengunci diri pada satu 
 
 > *Belajar bukan tentang siapa yang paling cepat, tapi siapa yang tetap konsisten.*
 
-* 🎓 Informatics Engineering Student
-* 🌾 Ponorogo, Indonesia
-* 💻 Exploring Programming & Computer Systems
-* 📚 Learning in Public
+- 🎓 Informatics Engineering Student
+- 🌾 Ponorogo, Indonesia
+- 💻 Exploring Programming & Computer Systems
+- 📚 Learning in Public
+- 🔭 Currently exploring C++, Python, and Linux
 
 ---
 
@@ -35,97 +44,42 @@ Saat ini aku masih menjelajahi dunia komputer dan belum mengunci diri pada satu 
 
 ### Currently Learning
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 ### Tools
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
 ---
-
-
 
 ## 📊 GitHub Analytics
 
-
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=aksara26&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
-
----
-
----
-
-## 📖 Learning Journey
-
-```text id="m08l2i"
-Semester 2
-
-├── C++ Fundamentals
-├── Algorithm & Logic
-├── Basic OOP
-├── Git & GitHub
-└── Problem Solving
-
-Next Journey
-
-├── Linux
-├── Computer Networks
-├── Data Structures
-└── Cyber Security
-```
-
-> **Wiwité isa jalaran saka kulina** — kemampuan lahir dari kebiasaan untuk terus berlatih.
-
----
-
-## 🚀 Featured Repositories
-
-| Repository          | Description                                                            |
-| ------------------- | ---------------------------------------------------------------------- |
-| **Belajar_mandiri** | Dokumentasi perjalanan belajar C++ dan algoritma sejak semester 2.     |
-| **Future Labs**     | Tempat eksperimen Linux, jaringan, dan proyek-proyek yang akan datang. |
-
----
-
-## 🎯 Goals
-
-* [x] Konsisten mengunggah hasil belajar
-* [x] Membangun GitHub sebagai learning journal
-* [ ] Menguasai Data Structure & Algorithm
-* [ ] Memperdalam Linux & Networking
-* [ ] Menemukan bidang yang paling cocok
-
----
-
-## 💭 Philosophy
-
-> *“Aku ora ngoyak dadi sing paling cepet. Aku mung pengin saben dina dadi luwih apik tinimbang wingi.”* 🌾
-
-```cpp id="4rl7i8"
-class Arya {
-public:
-    string principle = "Wiwite isa jalaran saka kulina";
-    string mindset = "Keep learning, stay humble";
-};
-```
-
----
-
-## 📫 Connect
-
 <p align="center">
-  <a href="https://www.instagram.com/aryas.note">
-    <img src="https://img.shields.io/badge/Instagram-@aryas.note-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=aksara26&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
+    height="165"
+    alt="GitHub Statistics"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=aksara26&layout=compact&theme=tokyonight&hide_border=true"
+    height="165"
+    alt="Top Languages"
+  />
 </p>
 
 <p align="center">
-  <sub>From Ponorogo, documenting one commit at a time. 🌾</sub>
+  <img
+    src="https://streak-stats.demolab.com?user=aksara26&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak"
+  />
 </p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aksara26/aksara26/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aksara26/aksara26/output/github-snake.svg">
-  <img alt="GitHub Snake" src="https://raw.githubusercontent.com/aksara26/aksara26/output/github-snake.svg">
-</picture>
+
+---
+
+## 🧭 Learning Roadmap
+
+<p align="center">
+  <i>A
